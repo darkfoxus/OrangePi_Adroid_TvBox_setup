@@ -1,7 +1,7 @@
 # opi-hdmi-fix
 
 Force a working HDMI mode on an Allwinner Android box (tested on Orange Pi 4 Pro,
-Android 13 userdebug) when the TV rejects the default mode. It overrides the EDID
+Android 13 userdebug for a Samsung TV) when the TV rejects the default mode. It overrides the EDID
 the driver sees, and installs an init service that does it early in boot.
 
 ## Requirements
