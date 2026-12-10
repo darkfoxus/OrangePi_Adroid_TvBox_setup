@@ -1,5 +1,9 @@
 # OrangePi Android TV Box setup
 
+<p align="center">
+  <img src="assets/banner.png" alt="Orange Pi Android TV Box Automation" width="100%">
+</p>
+
 Boot-time fixes for an Allwinner Android box (tested on Orange Pi 4 Pro, Android 13
 userdebug) connected to a Samsung TV. Each fix is a separate module, run through one
 script, `opi.sh`:

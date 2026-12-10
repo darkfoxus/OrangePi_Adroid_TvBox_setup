@@ -1,2 +1,3 @@
 edid/
 .env
+modules/wol/wol.conf
